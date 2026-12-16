@@ -1,0 +1,4 @@
+application,source_repository,source_branch,source_commit,apk_path,version,build_status,runtime_status,sha256
+SWI-WebAPK-unverified,PENDING,PENDING,PENDING,SWI.apk,PENDING,PENDING,PENDING,0b06125f8298e254870a07dcc295879cf7c375465422fbbcd71fc9504df83da9
+SWI-Core,PENDING,PENDING,PENDING,SWI_Core.apk,PENDING,PENDING,PENDING,7403096a890bfa8340593a64f7652fee45e7296ba0b315a47ceba4caaec94b09
+SWI-verification,PENDING,PENDING,PENDING,SWI_verification.apk,PENDING,PENDING,PENDING,90ddb44b2260f10606469118bbdc4e2c486767fbbf10fff0692fac9c0760fdfd
